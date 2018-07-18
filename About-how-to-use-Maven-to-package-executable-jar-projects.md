@@ -34,7 +34,7 @@
 - 如果72个字节不够用，则另起一行并以空格开头
 - 以空格开头的行都被视为前一行的续行
 
-具体详细的规范请参见Java的官方文档，注意事项见“[Notes on Manifest and Signature Files](https://docs.oracle.com/javase/1.5.0/docs/guide/jar/jar.html#Notes on Manifest and Signature Files)”一节.
+具体详细的规范请参见Java的官方文档，注意事项见“[Notes on Manifest and Signature Files](https://docs.oracle.com/javase/1.5.0/docs/guide/jar/jar.html#Notes%20on%20Manifest%20and%20Signature%20Files)” 一节.
 
 还需要注意的是，Class-Path属性指定的类或jar包是本地的文件，不可以是远程访问的类或者JAR包文件中的JAR包，即不能是jar in jar；当然也就不能是本jar包中包含的jar包。要实现对jar in jar的引用，需要自定义相关代码来读取它们。
 
